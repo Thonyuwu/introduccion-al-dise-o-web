@@ -29,8 +29,8 @@ function mostrarFecha() {
 
 
 // 1. Datos de conexión con Supabase
-const SUPABASE_URL = "https://janoqfbuczxvhawxmyxb.supabase.co";
-const SUPABASE_KEY = "sb_publishable__SSFMeALBQfGXigE3OQxzw_mkkVDvhn";
+const SUPABASE_URL = " https://hypxybgvxvpwfqflijty.supabase.co";
+const SUPABASE_KEY = "sb_publishable_x6A2XiGzM9F2Qlk9xwBUvA_UK3HoJJz";
 
 // 2. Crear conexión
 const supabaseClient = supabase.createClient(
