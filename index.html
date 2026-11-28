@@ -1,4 +1,7 @@
 
+
+
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -49,6 +52,40 @@
         <button onclick="mostrarMensaje()">Sobre Sabrina</button>
         <button onclick="cambiarTitulo()">Cambiar título</button>
         <button onclick="mostrarFecha()">Ver fecha</button>
+
+
+<section id="login" class="login">
+    <h2>Inicia sesión 🎀</h2>
+    <p>Bienvenido al mundo de Sabrina Carpenter</p>
+
+    <form id="loginForm">
+        <label for="usuario">Usuario (correo electrónico)</label>
+        <input
+            type="email"
+            id="usuario"
+            placeholder="Escribe tu correo"
+            required
+        >
+
+        <label for="contrasena">Contraseña</label>
+        <input
+            type="password"
+            id="contrasena"
+            placeholder="Escribe tu contraseña"
+            required
+        >
+
+        <button type="submit">Enviar</button>
+    </form>
+
+    <p id="mensaje"></p>
+</section>
+
+<section id="bienvenida" class="login" hidden>
+    <h2>¡Bienvenido a mi mundo musical! 🩷</h2>
+    <p>Has iniciado sesión correctamente.</p>
+</section>
+
     </main>
 
     <!-- PIE DE PÁGINA -->
@@ -57,13 +94,9 @@
         <p>Creado por Anthony - 2026</p>
     </footer>
 
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script src="script.js"></script>
+
 
 </body>
 </html>
-
-<button onclick="cambiarFondo()">Cambiar fondo</button>
-
-
-
-<button onclick="mostrarMensaje()">Sobre Sabrina</button>
