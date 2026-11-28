@@ -30,12 +30,12 @@ function mostrarFecha() {
 
 // 1. Datos de conexión con Supabase
 const SUPABASE_URL = " https://hypxybgvxvpwfqflijty.supabase.co";
-const SUPABASE_KEY = "sb_publishable_x6A2XiGzM9F2Qlk9xwBUvA_UK3HoJJz";
+const SUPABASE_PUBLISHABLE_KEYS  = "sb_publishable_x6A2XiGzM9F2Qlk9xwBUvA_UK3HoJJz";
 
 // 2. Crear conexión
 const supabaseClient = supabase.createClient(
     SUPABASE_URL,
-    SUPABASE_KEY
+    SUPABASE_PUBLISHABLE_KEYS 
 );
 
 // 3. Obtener el formulario
